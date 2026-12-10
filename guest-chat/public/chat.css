@@ -1,0 +1,286 @@
+/* A plain look, to replace with your app's own. The colours follow the device's light or dark setting. */
+
+:root {
+  color-scheme: light dark;
+  --page: light-dark(#f4f5f7, #121417);
+  --surface: light-dark(#ffffff, #1b1e23);
+  --border: light-dark(#dfe2e7, #30353d);
+  --text: light-dark(#1b1e23, #eceef1);
+  --muted: light-dark(#667080, #9aa3b0);
+  --guest: light-dark(#1f5eff, #3b6fff);
+  --guest-text: #ffffff;
+  --accommodation: light-dark(#eceef2, #2a2e36);
+  --danger: light-dark(#c62828, #ff8a80);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  height: 100dvh;
+  display: flex;
+  justify-content: center;
+  background: var(--page);
+  color: var(--text);
+  font: 15px/1.45 system-ui, sans-serif;
+}
+
+.visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+}
+
+.chat {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  max-width: 480px;
+  height: 100%;
+  background: var(--surface);
+  border-inline: 1px solid var(--border);
+}
+
+.chat__header {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  padding: 14px 16px;
+  border-bottom: 1px solid var(--border);
+}
+
+.chat__header h1 {
+  margin: 0;
+  font-size: 17px;
+}
+
+.chat__header a {
+  color: var(--muted);
+  font-size: 13px;
+}
+
+.chat__messages {
+  flex: 1;
+  margin: 0;
+  padding: 16px;
+  overflow-y: auto;
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.chat__notice {
+  margin: 0;
+  padding: 8px 16px;
+  color: var(--muted);
+  font-size: 13px;
+  text-align: center;
+}
+
+.chat__embedded {
+  flex: 1;
+  width: 100%;
+  border: 0;
+}
+
+/* A message */
+
+.message {
+  display: flex;
+  flex-direction: column;
+  max-width: 82%;
+}
+
+.message--guest {
+  align-self: flex-end;
+  align-items: flex-end;
+}
+
+.message--accommodation {
+  align-self: flex-start;
+  align-items: flex-start;
+}
+
+.message__bubble {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  padding: 9px 12px;
+  border-radius: 16px;
+  background: var(--accommodation);
+}
+
+.message--guest .message__bubble {
+  background: var(--guest);
+  color: var(--guest-text);
+}
+
+.message__text {
+  margin: 0;
+  white-space: pre-wrap; /* Keeps the line breaks of the text. */
+  overflow-wrap: anywhere; /* Breaks a long URL instead of widening the bubble. */
+}
+
+.message__text a {
+  color: inherit;
+  text-decoration: underline;
+}
+
+.message__meta {
+  margin: 3px 6px 0;
+  color: var(--muted);
+  font-size: 12px;
+}
+
+.message--pending .message__bubble {
+  opacity: 0.6;
+}
+
+.message--failed .message__meta {
+  color: var(--danger);
+}
+
+/* A file of a message */
+
+.attachment {
+  margin: 0;
+  max-width: 100%;
+}
+
+.attachment--image img {
+  display: block;
+  max-width: 100%;
+  max-height: 320px;
+  min-height: 60px;
+  border-radius: 10px;
+}
+
+.attachment--file,
+.attachment--unavailable {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 8px 10px;
+  border-radius: 10px;
+  background: color-mix(in srgb, currentColor 10%, transparent);
+  color: inherit;
+  text-decoration: none;
+  overflow-wrap: anywhere;
+}
+
+.attachment--file::before,
+.attachment--unavailable::before {
+  content: "";
+  flex: none;
+  width: 14px;
+  height: 18px;
+  border: 2px solid currentColor;
+  border-radius: 3px;
+  opacity: 0.7;
+}
+
+.attachment--file:hover {
+  text-decoration: underline;
+}
+
+/* An answer is being written */
+
+.message--typing .message__bubble {
+  flex-direction: row;
+  gap: 4px;
+  padding: 14px 12px;
+}
+
+.message--typing i {
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: var(--muted);
+  animation: typing 1.2s infinite ease-in-out;
+}
+
+.message--typing i:nth-child(2) {
+  animation-delay: 0.15s;
+}
+
+.message--typing i:nth-child(3) {
+  animation-delay: 0.3s;
+}
+
+@keyframes typing {
+  0%, 60%, 100% { opacity: 0.3; }
+  30% { opacity: 1; }
+}
+
+/* The form */
+
+.chat__form {
+  padding: 10px 12px 12px;
+  border-top: 1px solid var(--border);
+}
+
+.chat__files {
+  margin: 0 0 8px;
+  padding: 0;
+  list-style: none;
+  color: var(--muted);
+  font-size: 13px;
+}
+
+.chat__row {
+  display: flex;
+  align-items: flex-end;
+  gap: 8px;
+}
+
+.chat__row textarea {
+  flex: 1;
+  min-height: 40px;
+  padding: 9px 12px;
+  resize: none;
+  border: 1px solid var(--border);
+  border-radius: 20px;
+  background: var(--surface);
+  color: inherit;
+  font: inherit;
+}
+
+.chat__attach,
+.chat__row button {
+  flex: none;
+  height: 40px;
+  border: 0;
+  border-radius: 20px;
+  font: inherit;
+  cursor: pointer;
+}
+
+.chat__attach {
+  display: grid;
+  place-items: center;
+  width: 40px;
+  background: var(--accommodation);
+  font-size: 22px;
+}
+
+.chat__row button {
+  padding: 0 16px;
+  background: var(--guest);
+  color: var(--guest-text);
+  font-weight: 600;
+}
+
+.link-button {
+  padding: 0;
+  border: 0;
+  background: none;
+  color: inherit;
+  font: inherit;
+  text-decoration: underline;
+  cursor: pointer;
+}

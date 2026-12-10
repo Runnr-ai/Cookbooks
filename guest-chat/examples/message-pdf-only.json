@@ -1,0 +1,32 @@
+{
+  "object": "message",
+  "id": "6b7c8d9e-0f1a-4b2c-83d4-e5f6a7b8c9d0",
+  "stay_id": "7a1e3c5f-0b9d-4f0e-a752-0b9f6c1e52a7",
+  "person_id": "2b7f0c1e-93a4-4d55-8f0e-6a1c2d3e4f5a",
+  "direction": "inbound",
+  "sender": "guest",
+  "sent_by_user_id": null,
+  "channel": "guest_portal",
+  "channel_message_id": null,
+  "content": "",
+  "attachments": [
+    {
+      "file_id": "8a1b2c3d-4e5f-4a6b-9c7d-8e9f0a1b2c3d",
+      "type": "document",
+      "mime_type": "application/pdf",
+      "filename": "passport.pdf",
+      "url": "https://storage.googleapis.com/runnr-accommodation-chat-uploads/…?X-Goog-Expires=3600&X-Goog-Signature=…",
+      "url_expires_at": "2026-12-01T10:55:03.040Z"
+    }
+  ],
+  "language": "en-GB",
+  "translation": null,
+  "translation_language": null,
+  "status": "received",
+  "is_unread": false,
+  "read_at": null,
+  "in_reply_to_message_id": null,
+  "created_at": "2026-12-01T09:55:03.040Z",
+  "sent_at": "2026-12-01T09:55:03.040Z",
+  "received_at": "2026-12-01T09:55:03.040Z"
+}

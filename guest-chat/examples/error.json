@@ -1,0 +1,8 @@
+{
+  "error": {
+    "code": "chat_unavailable",
+    "message": "The guest portal chat of this accommodation is turned off. An admin of the accommodation can turn it on in the guest portal settings of Runnr.ai.",
+    "param": null,
+    "request_id": "req_9821e540e9333ad17056a80c"
+  }
+}
