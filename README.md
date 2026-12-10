@@ -24,6 +24,13 @@ The guides explain the calls with `curl`, so they are of use whatever language y
 - **An API key** comes from **Settings → API keys** in [app.runnr.ai](https://app.runnr.ai): see [Getting an API key](https://docs.runnr.ai/api/api-keys/). Each cookbook says which permissions it needs.
 - **Building with an AI assistant?** Give it the cookbook's folder, and [docs.runnr.ai/llms.txt](https://docs.runnr.ai/llms.txt), which lists every page of the docs as Markdown.
 
+## Example code
+
+The code here is example code. It is provided as it is, to learn from and to build on, and Runnr.ai does not support it as a product: test what you take from it, and make it fit for production yourself. Each cookbook says what its sample leaves out.
+
 ## Licence
 
-[MIT](LICENSE): use the code in your own product, changed or not.
+The code is under the [MIT licence](LICENSE): use it in your own product, changed or not, closed source or open.
+
+- **The licence covers the code only.** It gives no right to the Runnr.ai name and logo.
+- **The licence covers this repository, not the API.** Your use of the Runnr.ai API stays governed by the terms you have with Runnr.ai for the API.
