@@ -1,0 +1,23 @@
+{
+  "object": "message",
+  "id": "9d2c7b1a-4e5f-4a6b-8c7d-0e1f2a3b4c5d",
+  "stay_id": "7a1e3c5f-0b9d-4f0e-a752-0b9f6c1e52a7",
+  "person_id": "2b7f0c1e-93a4-4d55-8f0e-6a1c2d3e4f5a",
+  "direction": "inbound",
+  "sender": "guest",
+  "sent_by_user_id": null,
+  "channel": "guest_portal",
+  "channel_message_id": null,
+  "content": "Hi! What time is breakfast?\nAnd can I book a table?",
+  "attachments": [],
+  "language": "en-GB",
+  "translation": null,
+  "translation_language": null,
+  "status": "received",
+  "is_unread": false,
+  "read_at": null,
+  "in_reply_to_message_id": null,
+  "created_at": "2026-12-01T09:41:12.118Z",
+  "sent_at": "2026-12-01T09:41:12.118Z",
+  "received_at": "2026-12-01T09:41:12.118Z"
+}

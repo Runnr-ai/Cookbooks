@@ -1,0 +1,37 @@
+{
+  "object": "list",
+  "data": [
+    {
+      "object": "event",
+      "id": "0b9f6c1e-52a7-4f0e-9d0b-7a1c3e5f8a21",
+      "type": "message.created",
+      "created_at": "2026-12-01T09:41:19.310Z",
+      "api_version": "1",
+      "accommodation_id": "c7214abc-9ba5-464b-95f2-24bc91fb0fb5",
+      "organization_id": null,
+      "data": {
+        "object": "message",
+        "id": "3e4f5a6b-7c8d-4e9f-a0b1-c2d3e4f5a6b7",
+        "stay_id": "7a1e3c5f-0b9d-4f0e-a752-0b9f6c1e52a7",
+        "person_id": "2b7f0c1e-93a4-4d55-8f0e-6a1c2d3e4f5a",
+        "direction": "outbound",
+        "sender": "assistant",
+        "sent_by_user_id": null,
+        "channel": "guest_portal",
+        "channel_message_id": null,
+        "content": "Breakfast is served daily from 07:00 to 10:30 in the restaurant on the ground floor.\n\nYou can book a table at https://example.com/restaurant.",
+        "attachments": [],
+        "language": "en-GB",
+        "translation": null,
+        "translation_language": null,
+        "status": "pending",
+        "is_unread": false,
+        "read_at": null,
+        "in_reply_to_message_id": "9d2c7b1a-4e5f-4a6b-8c7d-0e1f2a3b4c5d",
+        "created_at": "2026-12-01T09:41:19.310Z",
+        "sent_at": null,
+        "received_at": null
+      }
+    }
+  ]
+}

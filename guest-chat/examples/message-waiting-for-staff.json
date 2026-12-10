@@ -1,0 +1,23 @@
+{
+  "object": "message",
+  "id": "7c8d9e0f-1a2b-4c3d-94e5-f6a7b8c9d0e1",
+  "stay_id": "7a1e3c5f-0b9d-4f0e-a752-0b9f6c1e52a7",
+  "person_id": "2b7f0c1e-93a4-4d55-8f0e-6a1c2d3e4f5a",
+  "direction": "inbound",
+  "sender": "guest",
+  "sent_by_user_id": null,
+  "channel": "guest_portal",
+  "channel_message_id": null,
+  "content": "Can someone come and have a look today?",
+  "attachments": [],
+  "language": "en-GB",
+  "translation": null,
+  "translation_language": null,
+  "status": "received",
+  "is_unread": true,
+  "read_at": null,
+  "in_reply_to_message_id": null,
+  "created_at": "2026-12-01T09:58:21.907Z",
+  "sent_at": "2026-12-01T09:58:21.907Z",
+  "received_at": "2026-12-01T09:58:21.907Z"
+}

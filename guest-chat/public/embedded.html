@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Guest chat, embedded</title>
+    <link rel="stylesheet" href="/chat.css">
+  </head>
+  <body>
+    <!-- The other way to add the chat: load the chat of the Runnr.ai guest portal in an iframe. start_guest_chat
+         returns its address in person.embedded_chat_url. The address signs the guest in, so get it from your
+         server for this guest only, and don't keep it in your page's source, logs or analytics. -->
+    <main class="chat">
+      <header class="chat__header">
+        <h1>Chat with reception</h1>
+        <a href="/">Own chat</a>
+      </header>
+      <iframe class="chat__embedded" id="chat" title="Chat with reception"></iframe>
+      <p class="chat__notice" id="notice" hidden>The chat is not available right now.</p>
+    </main>
+    <script type="module">
+      const response = await fetch("/api/chat", { method: "POST" });
+      const chat = response.ok ? await response.json() : {};
+      if (chat.embedded_chat_url) {
+        document.getElementById("chat").src = chat.embedded_chat_url;
+      } else {
+        // Null when the guest portal or its chat is turned off for the accommodation.
+        document.getElementById("chat").hidden = true;
+        document.getElementById("notice").hidden = false;
+      }
+    </script>
+  </body>
+</html>

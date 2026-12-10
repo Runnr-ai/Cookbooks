@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Guest chat</title>
+    <link rel="stylesheet" href="/chat.css">
+  </head>
+  <body>
+    <main class="chat">
+      <header class="chat__header">
+        <h1>Chat with reception</h1>
+        <a href="/embedded.html">Embedded chat</a>
+      </header>
+
+      <ol class="chat__messages" id="messages" aria-live="polite"></ol>
+      <p class="chat__notice" id="notice" hidden></p>
+
+      <form class="chat__form" id="form">
+        <ul class="chat__files" id="files"></ul>
+        <div class="chat__row">
+          <label class="chat__attach" title="Add a photo or PDF">
+            <span aria-hidden="true">+</span>
+            <span class="visually-hidden">Add a photo or PDF</span>
+            <!-- What upload_file accepts. Without HEIC, an iPhone converts its photos to JPEG. -->
+            <input type="file" id="file" accept="image/jpeg,image/png,image/webp,application/pdf" multiple hidden>
+          </label>
+          <textarea id="text" rows="1" maxlength="3200" placeholder="Write a message" aria-label="Message"></textarea>
+          <button type="submit">Send</button>
+        </div>
+      </form>
+    </main>
+    <script type="module" src="/chat.js"></script>
+  </body>
+</html>

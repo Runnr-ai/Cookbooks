@@ -1,0 +1,16 @@
+{
+  "name": "runnr-cookbook-guest-chat",
+  "version": "1.0.0",
+  "description": "A guest chat in your own app, on the Runnr.ai public API",
+  "private": true,
+  "type": "module",
+  "license": "MIT",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "start": "node server.js",
+    "mock": "node mock/mock-runnr.js",
+    "test": "node --test"
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "object": "guest_chat",
+  "status": "waiting_for_pms",
+  "person": {
+    "object": "person",
+    "id": "2b7f0c1e-93a4-4d55-8f0e-6a1c2d3e4f5a",
+    "pms_person_id": "G-88213",
+    "first_name": "Anna",
+    "last_name": null,
+    "language": "nl",
+    "guest_portal_url": "https://app.runnr.ai/…",
+    "embedded_chat_url": "https://app.runnr.ai/…",
+    "created_at": "2026-12-01T09:40:58.201Z",
+    "updated_at": "2026-12-01T09:40:58.230Z"
+  },
+  "stay": {
+    "object": "stay",
+    "id": "7a1e3c5f-0b9d-4f0e-a752-0b9f6c1e52a7",
+    "accommodation_id": "c7214abc-9ba5-464b-95f2-24bc91fb0fb5",
+    "pms_stay_id": "S-55120",
+    "reservation_id": null,
+    "pms_reservation_id": null,
+    "confirmation_number": null,
+    "source_reservation_id": null,
+    "status": "unknown",
+    "check_in_date": null,
+    "check_out_date": null,
+    "room_name": null,
+    "booker": null,
+    "guests": [
+      {
+        "object": "person",
+        "id": "2b7f0c1e-93a4-4d55-8f0e-6a1c2d3e4f5a",
+        "pms_person_id": "G-88213",
+        "first_name": "Anna",
+        "last_name": null,
+        "language": "nl",
+        "guest_portal_url": "https://app.runnr.ai/…",
+        "embedded_chat_url": "https://app.runnr.ai/…",
+        "created_at": "2026-12-01T09:40:58.201Z",
+        "updated_at": "2026-12-01T09:40:58.230Z"
+      }
+    ],
+    "created_at": "2026-12-01T09:40:58.215Z",
+    "updated_at": "2026-12-01T09:40:58.215Z"
+  }
+}

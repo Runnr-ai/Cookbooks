@@ -1,0 +1,32 @@
+{
+  "object": "message",
+  "id": "5a6b7c8d-9e0f-4a1b-b2c3-d4e5f6a7b8c9",
+  "stay_id": "7a1e3c5f-0b9d-4f0e-a752-0b9f6c1e52a7",
+  "person_id": "2b7f0c1e-93a4-4d55-8f0e-6a1c2d3e4f5a",
+  "direction": "inbound",
+  "sender": "guest",
+  "sent_by_user_id": null,
+  "channel": "guest_portal",
+  "channel_message_id": null,
+  "content": "The tap in room 204 is dripping, see the photo.",
+  "attachments": [
+    {
+      "file_id": "5e0c2b9a-7d41-4f3e-9c8b-1a2d3e4f5a6b",
+      "type": "image",
+      "mime_type": "image/jpeg",
+      "filename": "tap.jpg",
+      "url": "https://storage.googleapis.com/runnr-accommodation-chat-uploads/…?X-Goog-Expires=3600&X-Goog-Signature=…",
+      "url_expires_at": "2026-12-01T10:52:40.310Z"
+    }
+  ],
+  "language": "en-GB",
+  "translation": null,
+  "translation_language": null,
+  "status": "received",
+  "is_unread": false,
+  "read_at": null,
+  "in_reply_to_message_id": null,
+  "created_at": "2026-12-01T09:52:40.310Z",
+  "sent_at": "2026-12-01T09:52:40.310Z",
+  "received_at": "2026-12-01T09:52:40.310Z"
+}
